@@ -174,3 +174,9 @@ poetry.toml
 pyrightconfig.json
 
 # End of https://www.toptal.com/developers/gitignore/api/python
+
+# Local SQLite databases
+*.sqlite
+
+# Requests to and responses from OpenAI (contain patient notes)
+artifacts/
